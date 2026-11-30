@@ -3,7 +3,7 @@
 **Management Information Systems (MIS) student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)<img width="267" height="400" alt="LinkedIn Headshot" src="https://github.com/user-attachments/assets/ef305eff-9c48-4439-8658-64e608a28d43" />
+<img width="267" height="400" alt="LinkedIn Headshot" src="https://github.com/user-attachments/assets/ef305eff-9c48-4439-8658-64e608a28d43" />
 
 
 ## About me
