@@ -1,4 +1,4 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Jack Boyles 👋
 
 **(Your major) student · Future data analyst**
 
