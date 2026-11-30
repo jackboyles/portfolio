@@ -16,11 +16,11 @@ I am a Senior at the University of Delaware Graduating December 2026, I am looki
 
 | Skill | My level (1–5) |
 | --- | --- |
-| Excel | 3 |
-| Python | 1 |
-| Data visualization | 2 |
-| Machine learning | 1 |
-| Presenting to a team | 3 |
+| Excel | 5 |
+| Python | 4 |
+| Data visualization | 4 |
+| Machine learning | 5 |
+| Presenting to a team | 5 |
 
 ## My projects
 
@@ -29,4 +29,4 @@ I am a Senior at the University of Delaware Graduating December 2026, I am looki
 
 ## Contact
 
-- LinkedIn: (paste your LinkedIn link here, or delete this line)
+- LinkedIn: [(paste your LinkedIn link here, or delete this line)](https://www.linkedin.com/in/jackrboyles/)
