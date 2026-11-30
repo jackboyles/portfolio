@@ -29,4 +29,4 @@ I am a Senior at the University of Delaware Graduating December 2026, I am looki
 
 ## Contact
 
-- LinkedIn: [(paste your LinkedIn link here, or delete this line)](https://www.linkedin.com/in/jackrboyles/)
+- LinkedIn: (https://www.linkedin.com/in/jackrboyles/)
