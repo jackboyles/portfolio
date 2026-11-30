@@ -8,7 +8,7 @@
 ## About me
 
 <!-- Mission 1: replace the line below with 2 or 3 sentences about you. -->
-(Write two or three sentences about yourself: what you study, what you enjoy, and the job you would like one day.)
+I am a Senior at the University of Delaware Graduating December 2026, I am looking for a company to invest in my technical skills to use towards business operations.
 
 ## My skills
 
