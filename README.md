@@ -27,6 +27,7 @@ I am a Senior at the University of Delaware Graduating December 2026, I am looki
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
 
 ## Contact
 
